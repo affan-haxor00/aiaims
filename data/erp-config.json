@@ -1,0 +1,72 @@
+{
+  "departments": [
+    {
+      "listId": "COMMON",
+      "name": "Common",
+      "description": "Subjects shared across specializations",
+      "active": "true"
+    },
+    {
+      "listId": "DEPT-1",
+      "name": "Finance",
+      "description": "",
+      "active": "true"
+    },
+    {
+      "listId": "DEPT-2",
+      "name": "Human Resource Management",
+      "description": "",
+      "active": "true"
+    },
+    {
+      "listId": "DEPT-3",
+      "name": "Marketing",
+      "description": "",
+      "active": "true"
+    },
+    {
+      "listId": "DEPT-4",
+      "name": "Operations & Supply Chain Management",
+      "description": "",
+      "active": "true"
+    },
+    {
+      "listId": "DEPT-5",
+      "name": "System & Digital Business",
+      "description": "",
+      "active": "true"
+    }
+  ],
+  "assessments": [
+    {
+      "componentId": "COMP-1",
+      "name": "Internal Assessment 1",
+      "maximumMarks": "20",
+      "active": "true"
+    },
+    {
+      "componentId": "COMP-2",
+      "name": "Internal Assessment 2",
+      "maximumMarks": "20",
+      "active": "true"
+    },
+    {
+      "componentId": "COMP-3",
+      "name": "Assignment",
+      "maximumMarks": "20",
+      "active": "true"
+    },
+    {
+      "componentId": "COMP-4",
+      "name": "Viva",
+      "maximumMarks": "20",
+      "active": "true"
+    },
+    {
+      "componentId": "COMP-5",
+      "name": "End Semester",
+      "maximumMarks": "20",
+      "active": "true"
+    }
+  ]
+}
